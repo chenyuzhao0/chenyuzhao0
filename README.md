@@ -1,15 +1,27 @@
-## Hi 👋, I'm chenyuzhao0
+# Hi, I'm Chen Yu 👋
 
-### A passionate Java developer
+Computer Science & Engineering student who likes **building things from scratch** to understand how they work under the hood — from backend APIs and search algorithms to Unix shells and voice pipelines.
 
-- 📫 How to reach me **chenyuzhao053@gmail.com**
+- 🎯 Focused on **Backend Engineering (Java / Spring Boot)**, **Algorithms & AI (Python)**, and **Systems Programming (C / Linux)**
+- 🧠 Always learning by shipping small, real projects rather than just reading docs
+- 📫 Reach me at **[chenyuzhao053@gmail.com](mailto:chenyuzhao053@gmail.com)**
 
-<h3 align="left">Connect with me:</h3>
+---
+
+### Featured Projects
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[metroIA](https://github.com/chenyuzhao0/metroIA)** | Optimal route finder for Monterrey's metro network (Lines 1–3) using **A\*** search, custom heuristics, accessibility constraints, and a desktop GUI. | `Python` `A*` `Tests` |
+| **[twitter-clone-backend](https://github.com/chenyuzhao0/twitter-clone-backend)** & **[ClonTwitter](https://github.com/chenyuzhao0/ClonTwitter)** | Full-stack Twitter/X clone with a REST API, custom SQL timelines, atomic updates to prevent race conditions on likes, and a vanilla JS frontend. | `Java 21` `Spring Boot` `PostgreSQL` `JS` |
+| **[MapsPathFinder](https://github.com/chenyuzhao0/MapsPathFinder)** | Weighted directed graph routing engine implementing **Dijkstra's algorithm**, verified with JUnit tests. | `Java` `JUnit` `Graphs` |
+| **[Myshell](https://github.com/chenyuzhao0/Myshell)** | Custom Unix shell written from scratch using POSIX syscalls (`fork`, `execvp`, `waitpid`, `chdir`) to understand process lifecycle and command parsing. | `C` `POSIX` `Linux` |
+| **[Scarlet](https://github.com/chenyuzhao0/Scarlet)** *(WIP)* | Local voice assistant built around a thread-safe finite state machine, live audio capture, and acoustic wake-word detection (`openWakeWord`). | `Python` `Audio` `FSM` |
+
+---
+
+### Tech Stack
+
 <p align="left">
-<a href="https://github.com/chenyuzhao0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="chenyuzhao0" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,c,postgres,mysql,js,html,css,git,linux,postman,figma" alt="Tech Stack" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matlab" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=matlab" alt="matlab" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/spring" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=spring" alt="spring" width="40" height="40"/> </a></p>
-
-
